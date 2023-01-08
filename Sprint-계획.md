@@ -1,33 +1,26 @@
 # 스프린트 계획
 
-## 1주차 
+## 1일차
 1. coding convention
 2. git branch 전략
 3. 요구사항 정의
-4. erd
 5. 구조 설계
 
-## 2주차
-1. Splash 화면
-2. Archiecture 설계
+## 2일차
+1. Multi Module 세팅
+2. buildSrc + Kotlin DSL
 
-## 3주차
-1. Login UI 및 Google OAuth2.0 구현
-2. 공통 뷰 구현
+## 3일차
+1. Data & Domain Module 세부 구현
+2. Test Code 작성
+3. UI 개발 전 초기 세팅
 
-## 4주차
-1. Home/Music 구현
-2. Home/Album 구현
+## 4일차
+1. Home & Detail 화면 구현
+2. Paging 구현
+3. 리팩토링
 
-## 5주차
-1. Home/Profile 구현
-2. Home/Search 구현
-
-## 6주차
-1. Network 연결
-2. 등록 기능 구현
-
-## 7주차
-1. 테스트 앱 배포
-2. 자동 배포 추가
-3. 발표 ppt 제작
+## 5일차
+1. 문서 정리
+2. 리드미 작성
+3. 제출

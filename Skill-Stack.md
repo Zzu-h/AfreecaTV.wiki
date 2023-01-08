@@ -1,10 +1,13 @@
 ## Skill
 
 - Flow
-- LiveData
 - Hilt
-- RoomDB
 - Retrofit2
-- FileUtil
 - ViewModel
-- Glide
+- Coil
+- junit
+- Coroutine
+- MockWebServer
+- Paging3
+- ViewPager2
+- DataBinding

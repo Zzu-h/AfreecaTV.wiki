@@ -24,3 +24,12 @@
         userAgentString = "Web"
     }
     ```
+
+## Repository 구현체의 위치
+- 지금까지 Repository 추상 클래스는 Domain Layer에 담아두고 구현체는 Data Layer에 담았다.
+- 그 이유는 View와 Data Layer의 상호작용을 Repository를 통해 매핑이라던지 하나의 추상화를 거쳐가 서로의 분리를 더 명확히 했기 때문이다.
+- Multi Module로 구현을 하게 되면서 Domain Module과 Data Module의 분리가 되며 구현체와 추상체가 서로 떨어지게 되었다.
+- 하지만 모듈간의 의존을 하게 되면서 순환 의존이되어 문제가 발생했고, 구현체와 추상체가 하나로 묶여서 관리될 필요가 있었다.
+- 그렇게 되었을 때, domain layer와 data layer에서 어디에 Repository를 담아야 할까를 고민하게 되었다.
+- 나의 Repository의 역할은 data layer와 ui layer의 상호작용을 도맡는다.
+- 그렇기에 Domain Layer에서 이 둘 사이의 상호작용을 하는 것이 옳다고 생각해 Domain Module에 담았다.
